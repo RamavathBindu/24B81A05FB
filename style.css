@@ -1,0 +1,45 @@
+
+body {
+    font-family: Arial;
+    background-color: lightblue;
+    margin: 0;
+    text-align: center;
+}
+
+h1 {
+    background-color: navy;
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    background-color: black;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+}
+
+nav a:hover {
+    background-color: gray;
+}
+
+h2 {
+    color: navy;
+    margin-top: 30px;
+}
+
+p {
+    font-size: 18px;
+    color: black;
+}
+
+footer {
+    background-color: navy;
+    color: white;
+    padding: 15px;
+    margin-top: 50px;
+}
